@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoMurisengo",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Murisengo\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
-    {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Murisengo, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
+    { 
+	  "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de lo castello et de le opere de Murisengo",
+      "message": "Sappia ciascuno, homo et femina, che sta in Murisengo o che ci passa: per voluntà de la comunità et de lo conte de Murisengo se fa bando publico ad ogni persona.\n\nMurisengo è terra antica del Marchesato de Monferrato, posta fra colli, vigne, campi et boschi, in posizione buona per le vie che menano verso Montiglio, Cocconato, Casalborgone et Villadeati.\n\nLo nome de Murisengo è conosciuto già ne l'anno CMXL, quando un nobile chiamato Gumbertus de Munesingo comparve in uno placito astigiano come vassallo del conte Umberto de Asti. In uno diploma de lo imperatore Corrado, de l'anno MXXVII, lo loco appare tra li possessi del monastero de San Pietro in Ciel d'Oro de Pavia. Più tardi, nel diploma de Federico imperatore de l'anno MCLXIV, Munesenge fu posto tra le terre confermate a lo marchese Guglielmo de Monferrato.\n\nNel tempo presente Murisengo è terra de signoria et de feudo. Dopo li domini de Montiglio et de Radicati de Brozolo, dal tempo de l'anno MCCCCXX il feudo è tenuto da li signori Scozia, con titolo comitale, sotto la fedeltà de li marchesi Paleologi. La Terra è tenuta a mandare al Marchese, quando ne fa richiesta, dui balestrieri per lo servitio de lo Stato.\n\nChi sa fare lo mastro da muro, chi sa fare lo scalpellino, chi sa fare lo marangone, chi sa fare lo fabro, venga: lo castello et le case fortificate hano bisogno de continua cura, per mura, torri, porte, fossati, tetti et cammini. Chi sappia fare o acconciare zappe, vanghe, vomeri, falci, chiavi, cardini et ferramenta da cavallo et da carro serà tenuto in bona consideratione.\n\nPer la custodia de lo castello, de le porte et de le vie se cercano homini fidati et de bona fama.\n\nChi conosca l'arte de lo campo venga: le terre de Murisengo domandano molte braccia. Massari, bifolchi, aratori, seminatori et messori sono richiesti secondo le stagioni. Sono cercati ancora fattori capaci de reggere una possessione per conto de lo conte o de li possessori de le terre, et de tenere conto de le sementi, de li censi et de li affitti.\n\nChi conosca l'arte de la vigna venga: li colli de Murisengo sono adatti a le vigne. Vignaioli, potatori et garzoni sono cercati per zappare la terra, porre pali, legare le viti, vendemiare et condurre lo mosto a la cantina.\n\nChi sappia governare buoi, cavalli, muli et altre bestie, chi sa fare lo bovaro, chi sa fare lo stalliero, venga: troverà opera presso lo conte et li possessori de le terre.\n\nChi sa fare lo boscarolo, chi sa fare lo carbonaro, venga: li boschi danno legname et fascine a chi sappia tagliare et condurre la legna.\n\nChi sa fare lo fornaro, chi sa fare lo mugnaro, venga: la terra ha bisogno de chi macini lo grano et tenga cura del forno.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che sappiano transportare grano, vino, legna, pietra et sale verso Montiglio, Cocconato, Casalborgone et le terre vicine.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, chi sa fare lo conciatore, venga: le famiglie et li viandanti hano bisogno de panni, scarpe et corregge.\n\nChi sappia leggere, scrivere et tenere conto de vendite, affitti, censi et instrumenti, venga: notari et scrivani troveranno opera per li affari de la terra et de lo conte.\n\nLa giesa de Murisengo et li altri luoghi de devotione de la contrata hano bisogno de persone che sappiano custodire li arredi, preparare cere et lumi et prestare aiuto ne le feste et ne li servitii divini.\n\nChi conosca l'arte de lo speziale o de la cura de le ferite potrà trovare opera presso lo castello et tra le famiglie de la terra.\n\nA Murisengo troveranno inoltre opera servi, garzoni et giornalieri disposti a lavorare secondo lo bisogno de la stagione.\n\nChi venga con strumenti propri, bestie da lavoro o arte conosciuta potrà trattare salario, vitto, alloggio o pagamento per giornata. Li homini de bona condotta saranno preferiti a li vagabondi.\n\nMurisengo è terra de colli, de vigne, de campi, de boschi et de castello. Qui lo contadino può trovare terra, lo vignaiolo può trovare vigna et lo maestro d'arte può trovare committentia.\n\nBandito per voluntà de la comunità et de lo conte de Murisengo, a ciò che chi cerca possa trovare et chi lavora possa restare. Die decimo tertio Septembris, anno del Signore MCCCCXXX."
     }
   ]
 }

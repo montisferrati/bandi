@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoOdalengoG",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Odalengo Grande\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
-    {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Odalengo Grande, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
+    { 
+	  "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de li cantoni et de le terre de Odalengo Grande",
+      "message": "Sappia ciascuno, homo et femina, che sta in Odalengo Grande o che ci passa: per voluntà de la comunità de Odalengo Grande se fa bando publico ad ogni persona.\n\nOdalengo Grande è terra antica del Marchesato de Monferrato, posta tra la valle de la Stura, le coline de Murisengo, Cerrina, Villamiroglio, Robella et Odalengo Piccolo, in luogo utile per le vie che menano verso Casale, Vercelli et Torino.\n\nNel placito astigiano de l'anno CMXL se trova memoria de uno luogo collegato a beni de antica donazione, et ne l'anno MXCV lo nome Odalingum è novamente ricordato. Nel diploma de l'imperatore Enrico compare tra li luoghi de la valle de la Stura; nel diploma de l'anno MCLXIV lo loco è posto tra le terre confermate al marchese de Monferrato.\n\nIn antico tutto lo territorio era forse raccolto sotto uno medesimo nome. Soltanto ne l'anno MCCCVI lo marchese Teodoro Paleologo scrisse separatamente al comune et a li homini de Odalengo Maiore et al comune de Odalengo Minore. Da allora la terra maggiore et quella minore sono conosciute come luoghi distinti, benché vicini et legati da vie, acque, possessioni et consuetudini.\n\nOdalengo Grande è terra de molti cantoni et nuclei abitati. Qui non ogni homo vive presso una sola piazza, né entro una sola cinta, ma le case, li campi, le vigne, li boschi et li luoghi de culto sono sparsi tra le contrade.\n\nNel nucleo antiquo de la terra sta uno ricetto, già edificato tra lo secolo decimo et lo decimo secondo, con case et orti racchiusi et rinforzato da opere militari: ma esso non raccoglie né protegge tuti li homini de la terra, sparsi come sono tra tanti cantoni. In tempo de guerra, de scorreria o de grave paura, li homini et le robbe più necessarie de le contrade più lontane possono essere condotti verso lo vicino luogo forte de Pessine, dalla parte de Odalengo Piccolo, secondo lo bisogno, lo comando de li officiali et le consuetudini de le terre.\n\nChi sa fare lo mastro da muro, chi sa fare lo scalpellino, chi sa fare lo fornaxaro, venga: per la cura de le case, de le chiese, de li ponti, de li pozzi et de li luoghi comuni de li cantoni troverà committentia presso li possessori et la comunità.\n\nChi sa fare lo marangone, chi sa fare lo carpentiero, venga: se cercano lavoranti de legname per travi, porte, carri et aratri, et chi sappia tagliare legna, preparare pali da vigna, fascine et carbone.\n\nLi fabri et ferraioli potranno trovare utile opera: vomeri, zappe, vanghe, falci, chiavi et ferramenti da porta, et chi sappia ferrare cavalli, muli et buoi.\n\nChi conosca l'arte de lo campo venga: le terre de Odalengo Grande domandano molte braccia. Massari, bifolchi, aratori, seminatori et messori sono richiesti secondo le stagioni, in ogni cantone.\n\nChi conosca l'arte de la vigna venga: le vigne danno bon lavoro ne la stagione. Vignaioli, potatori et garzoni sono cercati per zappare la terra, porre pali, custodire l'uva, vendemiare et condurre lo mosto a la cantina.\n\nChi sappia governare buoi, vacche, cavalli, pecore et altre bestie, chi sa fare lo bovaro, chi sa fare lo mandriano, venga: li prati et li pascoli sono pochi in talune contrade et asciutti in altre, ma troverà comunque opera presso li possessori.\n\nChi sa fare lo boscarolo, chi sa fare lo carbonaro, venga: li boschi de la terra danno opera a chi sappia tagliare fascine, legna da ardere et pali da vigna, con rispetto de li diritti de ogni cantone.\n\nChi sappia scavare fossi, pulire rivi, riparare ponti et rialzare sponde venga: troverà opera ne la cura de li campi, de le strade et de le case, lungo li terreni de valle et le vie che attraversano la Stura.\n\nChi sa fare lo mugnaro, chi sa fare lo fornaro, venga: la terra ha bisogno de chi macini lo grano, prepari la farina et tenga cura del forno.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che sappiano transportare grano, vino, legna, pietra, sale et altre robbe tra li cantoni de Odalengo, Murisengo, Cerrina, Villamiroglio, Robella et Casale.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, chi sa fare lo conciatore, venga: le famiglie hano bisogno de panni, scarpe et corregge.\n\nLi luoghi sacri de Odalengo, et in prima la antiqua giesa de San Quirico, con la sua torre che ancora oggi si vede, hano bisogno de persone che sappiano custodire li arredi, preparare cere et lumi et prestare aiuto ne le feste et ne li servitii divini. La terra appartiene ancora a la diocesi de Vercelli, poiché quella de Casale non è stata ancora costituita.\n\nChi sappia leggere, scrivere et tenere conto de vendite, affitti, censi et instrumenti, venga: notari et scrivani troveranno opera per li affari de la comunità.\n\nChi conosca l'arte de lo speziale o de la cura de le ferite potrà trovare opera tra le famiglie de li cantoni.\n\nPoiché la terra è sparsa in molti cantoni et non vive tuta entro una sola cinta, se cercano homini fidati per custodire le vie, li raccolti, li bestiami et le robbe, et per accompagnare messi, recare lettere et avvisare li cantoni del pericolo.\n\nA Odalengo Grande troveranno inoltre opera servi, garzoni et giornalieri disposti a lavorare secondo lo bisogno de la stagione.\n\nChi venga con strumenti propri, bestie da lavoro o arte conosciuta potrà trattare salario, vitto, alloggio o pagamento per giornata. Li homini de bona condotta saranno preferiti a li vagabondi.\n\nOdalengo Grande è terra de molti cantoni, de campi, de vigne, de prati, de boschi, de acque et de antiche chiese. Qui lo contadino può trovare terra, lo vignaiolo può trovare vigna et lo maestro d'arte può trovare committentia.\n\nBandito per voluntà de la comunità de Odalengo Grande, a ciò che chi cerca possa trovare et chi lavora possa restare. Die decimo nono Augusti, anno del Signore MCCCCXXX."
     }
   ]
 }

@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoPenango",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Penango\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
     {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Penango, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+      "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de li cantoni et de le possessioni de Penango",
+      "message": "Sappia ciascuno, homo et femina, che sta in Penango o che ci passa: per voluntà de li homini et possessori de le contrade de Penango, sotto la giurisdictione de Moncalvo, se fa bando publico ad ogni persona.\n\nPenango è terra de coline et de contrade del Marchesato de Monferrato, posta tra Moncalvo, Grazzano, Calliano, Grana et Alfiano.\n\nLa terra et li suoi luoghi furono per lungo tempo parte de le possessioni de li signori de Olivola, ma vi ebbero sempre ragioni et terre li monaci de li santi Vittore et Corona de Grazzano, insieme con altri possessori ecclesiastici et laici. Nel tempo presente Penango, con Cioccaro et le altre contrade, non è comunità separata né feudo da sé, ma fa parte de li cantoni de Moncalvo: li contratti, li censi, li diritti et le consuetudini se trattano secondo la giurisdictione et li statuti de Moncalvo.\n\nPenango non è borgo raccolto, ma terra de più contrade, con corti, cascine, campi, prati et boschi sparsi tra li colli et le vie che menano a Moncalvo. Li cantoni sono distincti tra loro, et le vie che li uniscono domandano continua cura, specialmente ne lo tempo de pioggia, de raccolta et de passaggio de carri et bestie.\n\nChi sa fare lo mastro da muro, chi sa fare lo scalpellino, venga: per la cura de le case, de le corti, de le cantine, de li tetti et de li pozzi troverà committentia presso li possessori et li massari.\n\nChi sa fare lo marangone, chi sa fare lo fabro, venga: se cercano lavoranti de legname per travi, porte, carri et aratri, et fabri capaci de fare vomeri, zappe, falci, chiavi et ferramenta.\n\nChi conosca l'arte de lo campo venga: le terre de Penango et de le contrade vicine domandano molte braccia. Massari, bifolchi, aratori, seminatori et messori sono richiesti secondo le stagioni.\n\nAlcune terre sono de patroni forestieri, monasteri, chiese et ricchi possessori de Moncalvo, et altre sono tenute da li coloni per antica concessione de l'abbatia de Grazzano. Per ciò se cercano massari et fattori capaci de reggere una possessione per conto de li proprietari, et de tenere conto de li affitti, de li censi et de le parti de raccolto.\n\nNe le terre che se prestano a vigna se cercano ancora vignaioli, potatori et garzoni per zappare la terra, porre pali, legare le viti, custodire l'uva, vendemiare et condurre lo mosto a la cantina.\n\nChi sappia governare buoi, vacche, cavalli, pecore et altre bestie, chi sa fare lo bovaro, chi sa fare lo stalliero, venga: troverà opera presso li possessori de le possessioni.\n\nChi sa fare lo boscarolo, chi sa fare lo carbonaro, venga: li boschi danno legname et fascine a chi sappia tagliare secondo la stagione et lo diritto de ogni possessore. Nullo però tagli legna né pascoli bestie sopra beni altrui sença licentia de chi ne tiene ragione.\n\nChi sappia scavare fossi, pulire rivi, riparare strade et rialzare sponde venga: troverà opera ne la cura de le terre et de li camini verso Moncalvo, Grazzano, Calliano et Alfiano.\n\nLi mulini stanno ne la vicina Moncalvo et ne le terre intorno; chi sappia macinare grano o cuocere pane troverà opera solo presso li possessori maggiori, ché ne le contrade disperse ogni casa provede per sé.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che sappiano transportare grano, vino, legna, pietra, sale et altre robbe tra Penango, Cioccaro, Moncalvo, Grazzano, Calliano et Alfiano.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, chi sa fare lo conciatore, venga: le famiglie et li viandanti hano bisogno de panni, scarpe et corregge.\n\nLa giesa de San Grato de Penango et quella de San Vittore de Cioccaro, antiche chiese minori con cura d'anime, de statuto incerto, hano bisogno de persone che sappiano custodire li arredi, preparare cere et lumi et prestare aiuto ne le feste et ne li servitii divini. Se cercano anco cappellani, chierici et scrivani.\n\nNe le cose spirituali Penango è anticamente isola de la diocesi de Pavia ne la terra de Vercelli, per lo privilegio de papa Onorio al vescovo Fulco de l'anno MCCXVII, benché circondata da terre de la Chiesa de Vercelli et del Marchesato. Chi serva chiese, benefici et possessioni ecclesiastiche dovrà respectare li diritti de li rectori, de li monaci et de li patroni de li luoghi pii.\n\nChi sappia leggere, scrivere et tenere conto de vendite, affitti, censi et instrumenti, venga: notari et scrivani troveranno opera presso li possessori, li monasteri et li officiali de Moncalvo.\n\nChi conosca l'arte de lo speziale o de la cura de le ferite potrà trovare opera tra le famiglie et li viandanti.\n\nA Penango troveranno inoltre opera servi, garzoni et giornalieri disposti a lavorare secondo lo bisogno de la stagione.\n\nChi venga con strumenti propri, bestie da lavoro o arte conosciuta potrà trattare salario, vitto, alloggio o pagamento per giornata. Li homini de bona condotta saranno preferiti a li vagabondi.\n\nPenango è terra de colline, de campi, de prati, de boschi, de corti et de chiese antiche. Qui lo contadino può trovare terra et lo maestro d'arte può trovare committentia.\n\nBandito per voluntà de li homini et possessori de le contrade de Penango, sotto la giurisdictione de Moncalvo, a ciò che chi cerca possa trovare et chi lavora possa restare. Die decimo quarto Aprilis, anno del Signore MCCCCXXX."
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "_metaDatiJson": {
+    "nomeJson": "bandoCocconato",
+    "repoJson": "bandi",
+    "note": "Release bandi - rev 3 volgare"
+  },
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-11-04T12:00:00Z",
+  "infoLuogo": [
+    {
+      "fazione": {
+        "stato": "Contado di Cocconato",
+        "dinastia": "Radicati",
+		"notaFazione": "Consortile di feudatari imperiali (investitura Sigismondo 1413), non vassalli del Monferrato dopo il 1355. Aderenza non vincolante a Gian Galeazzo Visconti (1399); vassallaggio verso il vescovo di Vercelli (investitura 1438). Dedizione ai Savoia solo dal 1446 (post-1430). Stendardo: Radicati o neutro; Visconti sovrastimerebbe il legame."
+      },
+      "type": "Bando",
+      "title": "De li mestieri et lavori cercati in Cocconato",
+      "message": "Sappia ciascuno, homo et femina, che sta in Cocconato o che ci passa: per parte de li signori de Cocconato, conti de Radicata, et de lo castellano loro, se fa bando publico, secondo li capitoli et li ordinamenti de lo consortile.\n\nCocconato sta in alto, intorno al castello, tra li colli de la Versa. Qui passano le vie tra l'Astigiano, lo Po et Torino: serveno braccia et mestieri in lo borgo, in Tuffo, a Rosingana, a Giustinito et ne le contrade.\n\nChi sa fare lo mastro da muro venga: lo castello, le mura et le case hanno besogno de reparo.\n\nChi sa fare lo marangone venga: se cercano travi, usci, carri, ruote et strumenti da campagna.\n\nChi sa fare lo fabro venga: se cerca ferro per zappe, falci, chiavi, serrature et ferri da cavallo.\n\nManuali: se cercano per condurre pietra, calcina et coppi, et per nettare li camini, li scoli et li ponti.\n\nNe le terre che se prestano a vigna, vignaioli et legatori hanno lavoro secondo la stagione. Bottai: se racconciano botti, mastelli et secchi.\n\nAratori, zappatori, messori et massari: lavorate le terre. Chi serve avrà parte de lo fructo secondo lo patto.\n\nBovari, pastori et stallieri: custodiscano le bestie. Falciatori: governino lo fieno senza danno a li campi altrui.\n\nChi sa tagliare legna, fare fascine et pali tratti con li possessori de li boschi.\n\nCarrettieri, mulattieri et someggiatori: portino biade, sale et panni per le vie de la Versa, rendendo fedele conto de la roba.\n\nMugnai, fornari, calzolai, tessitori et sarti: tegnano bottega aperta. Osti et cuochi: tegnano pronto vitto et foraggio per li viandanti.\n\nPer la guardia de lo castello lo castellano riceve homini fidati, secondo lo mandato de li signori; non è promesso soldo continuo a chiunque venga.\n\nLa pieve de Santa Maria et la chiesa de San Pietro de Tuffo cercano chi sa lavorare pietra et legname per tetti et porte.\n\nNotari legittimi et scrivani: stiano pronti per contratti et inventarii; chi non ha titolo non faza instrumenti de publica fede.\n\nLi pedaggi se riscuotano solo da chi ha mandato de li signori, secondo le tariffe; nullo exiga denari né prometta esentioni senza autorità.\n\nChi vole prendere casa o possessione tratti prima con chi ne tiene ragione: lo solo venire in terra non scioglie da obblighi. Nullo tagli legna né meni bestie in beni altrui senza licentia.\n\nChi cerca lavoro dica la sua arte et lo tempo che pò servire; mercede, vitto et alloggio siano pattuiti avanti.\n\nCocconato ha besogno de bona mano ne li campi, de arte ne le case, de diligentia ne le vie. Chi la aiuta serà ricordato.\n\nBandito a sono de tromba et affixo a la porta de lo castello, die vigesimo mensis septembris, anno del Signore MCCCCXXX."
+    }
+  ],
+  "grida": [
+    {
+      "id": "bando_occupazione_cocconato",
+      "date": "die 20 mensis Aprilis MCCCCXXXI",
+      "type": "Grida",
+      "titolo": "Grida de li signori de Cocconato: lo marchese move arme",
+      "messaggio": "Se fa sapere a li homini de Cocconato et de le terre nostre che lo marchese de Monferrato, Zoanne Iacomo Paleologo, ha mosso arme contra le terre de li signori de Cocconato, de li Turco et de lo vescovo de Asti. Per comandamento de li signori, le porte et le mura siano guardate de dì et de nocte; li homini atti a le arme stiano pronti ad ogni chiamata; nessuno dia ricetto a gente d'arme forestiera senza licentia de lo castellano. Chi contrafarà serà punito secondo li ordinamenti de lo consortile."
+    }
+  ]
+}

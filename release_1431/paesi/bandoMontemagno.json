@@ -2,24 +2,21 @@
   "_metaDatiJson": {
     "nomeJson": "bandoMontemagno",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Montemagno\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
     {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Montemagno, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+      "fazione": {
+        "stato": "Contado di Asti",
+        "dinastia": "Turco",
+        "notaFazione": "Il feudo e il castello di Montemagno erano tenuti dalla famiglia Turco (astigiana, tradizione ghibellina) dal 1342, sotto la supervisione del Contado di Asti. Asti stessa dal 1422 era sotto la protezione di Filippo Maria Visconti, duca di Milano. Le tensioni tra le fazioni nel 1430 porteranno l'assedio monferrino della città di Asti nel 1431. La comunita di Montemagno, distinta dal feudatario, manteneva pero un legame di fedelta diretto e documentato con il marchese di Monferrato (statuti 1403, franchigie 1419): i bandi economici/comunitari riflettono questo canale, mentre le grida di natura politico-militare rifletterebbero piu propriamente l'autorita dei Turco.",
+        "araldica": "Scudo d'argento, all'aquila di nero, armata, linguata e coronata di rosso (fonte genealogica non verificata su primaria, da trattare con cautela)."
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de le franchisie et de le mercantie de Montemagno",
+      "message": "Sappia ciascuno, homo et femina, che sta in Montemagno o che ci passa: per voluntà de la comunità de Montemagno se fa bando publico ad ogni persona.\n\nMontemagno è terra posta sopra un colle del basso Monferrato, su le vie che menano a Casal, ad Asti, a Moncalvo, ad Alexandria, a Felizzano et a lo territorio de Milano.\n\nÈ terra de confine, ove s'incontrano le ragioni de la Chiesa et del comune de Asti, de li nobili Turco che tengono lo castello, et de la fedeltate che la comunità porta a lo illustrissimo marchese de Monferrato. Undici anni a dietro lo marchese Zoanne Iacomo le concesse franchisia sopra li dazii et li pedaggi con Viarigi, Casorzo, Grazzano et Castagnole, et licentia de condurre grano a macinare fin fora del territorio, verso Felizzano.\n\nChi sa fare lo mastro da muro, lo scalpellino o lo fornaxaro venga: lo castello et lo borgo hanno besogno de mura, torri, porte, fossati et tetti.\n\nChi sa fare lo marangone o lo fabro venga: se cercano travi, porte, carri, aratri, vomeri, zappe, falci, serrature, chiavi et ferri da cavallo.\n\nCarrettieri et mulattieri: portino vino, grano, sale, panni et ferro per le strade de Casal, Asti, Moncalvo, Felizzano et Viarigi, rendendo conto de la roba.\n\nOgni homo de bona fama pò vendere o comprare secondo li capitoli et le franchisie. Chi sa pesare, misurare et tenere conto de le mercantie troverà opera presso li mercanti et la comunità.\n\nMassari, bifolchi, aratori, seminatori et messori: li campi de lo colle, disboscati da molte generationi, domandano braccia secondo le stagioni.\n\nVignaioli, potatori et garzoni: la vigna occupa bona parte de lo colle. Legate le viti, custodite l'uva, vendemmiate et conducete lo mosto a la cantina.\n\nBovari et stallieri: li possessori et li viandanti cercano homini fidati per le bestie. Fornari, mugnai, tessitori, calzolai et conciatori: la terra ha besogno de pane, farina, panni, scarpe et corregge.\n\nLe giese de San Vittore, San Martino, San Cipriano et San Quirico, soggette a la pieve de Grana, et la giesa de Santa Maria de Bethleem cercano chi sa custodire li arredi et preparare cere et lumi. Scrivani et notai: tegnano conto de le rendite et de li affitti.\n\nSpeciali et medici da piaghe: troveranno opera presso lo castello et tra le famiglie.\n\nServi, garzoni et giornalieri troveranno lavoro secondo la stagione, in specie ne la vendemmia, ne la semina et ne la cura de le vie et de lo castello.\n\nChi viene con strumenti, bestie o arte conosciuta tratti salario, vitto, alloggio o paga a giornata avanti l'opera. Li homini de bona condotta serano preferiti a li vagabondi.\n\nMontemagno è terra de colle, castello, vigne et vie frequentate: lo mercante pò trattare, lo lavoratore trova pane.\n\nBandito per voluntà de la comunità de Montemagno, con lo assenso de lo illustrissimo marchese de Monferrato, a ciò che chi cerca possa trovare, chi commercia possa passare et chi lavora possa restare. Die decimo sexto Septembris, anno del Signore MCCCCXXX."
     }
   ]
 }

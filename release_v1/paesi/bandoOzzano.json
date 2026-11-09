@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoOzzano",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Ozzano\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
-    {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Ozzano, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
+    { 
+	  "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de lo castello et de le vigne de Ozzano",
+      "message": "Sappia ciascuno, homo et femina, che sta in Ozzano o che ci passa: per voluntà de la comunità de Ozzano se fa bando publico ad ogni persona.\n\nOzzano è borgo antico del Marchesato de Monferrato, posto sopra colle ben veduto tra Casale, Cella, Cereseto, Pontestura, Rosignano, Sala, San Giorgio et Treville, in luogo utile per le vie, per li campi, per le vigne et per le possessioni de la contrata.\n\nLa storia de Ozzano è legata a li vescovi de Vercelli et a li marchesi de Monferrato: diversi diplomi imperiali toccano questa terra, et ne l'anno MCLXIV lo imperatore Federico la concesse a lo marchese Guglielmo. Da allora lo borgo fo fortificato, et segue le sorte de lo marchese de Monferrato.\n\nLo castello, che ha lo suo nucleo antiquo ne lo secolo duodecimo, et le mura de lo borgo hano bisogno de continua cura. Chi sa fare lo mastro da muro, chi sa fare lo scalpellino, chi sa fare lo fornaxaro, venga: troverà committentia presso la comunità et li possessori de le case, per mura, fossati, tetti, cantine et pozzi.\n\nChi sa fare lo marangone, chi sa fare lo fabro, venga: se cercano lavoranti de legname per travi, porte, carri et aratri, et fabri capaci de fare vomeri, zappe, falci, chiavi, cardini et ferramenta da cavallo.\n\nHomini fidati sono cercati per la guardia de lo castello, de le porte et de le mura, et per dare aviso ne lo tempo de pericolo.\n\nLa pietra de le colline et la calcina sono utili a le opere de lo borgo. Chi sa fare lo cavatore, chi sa fare lo calcinaro, chi sa fare lo fornaciaio, venga: se cercano homini capaci de estrarre, tagliare et lavorare pietra, preparare calcina et condurre li materiali verso lo castello, le chiese, le case et li cantieri.\n\nChi conosca l'arte de lo campo venga: lo borgo et le sue contrade sono circondati da campi, prati, vigne et possessioni. Massari, bifolchi, aratori, seminatori et messori sono richiesti secondo le stagioni.\n\nChi conosca l'arte de la vigna venga: le vigne de Ozzano dano bon lavoro ne la stagione. Vignaioli, potatori et garzoni sono cercati per zappare la terra, porre pali, legare le viti, custodire l'uva, vendemiare et condurre lo mosto a la cantina.\n\nChi sappia governare buoi, vacche, cavalli, pecore et altre bestie, chi sa fare lo bovaro, chi sa fare lo stalliero, venga: troverà opera presso li possessori de le terre.\n\nChi sa fare lo boscarolo, chi sa fare lo carbonaro, venga: li boschi de la contrata danno legname et fascine a chi sappia tagliare et condurre la legna.\n\nChi sa fare lo mugnaro, chi sa fare lo fornaro, venga: la terra ha bisogno de chi macini lo grano et tenga cura del forno.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che sappiano transportare grano, vino, legna, pietra, calcina, sale et altre robbe tra Ozzano, Casale, Cella, Cereseto, Pontestura, Rosignano et le terre vicine.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, chi sa fare lo conciatore, venga: le famiglie et li viandanti hano bisogno de panni, scarpe et corregge.\n\nLa giesa de San Salvatore, già ricordata ne li estimi vercellesi de l'anno MCCXCIX et novamente ne li scritti de lo secolo passato, è loco de antica devotione, et nel tempo presente par che sia rinovata con arte novella. Chi sappia custodire li arredi, preparare cere et lumi, tenere in ordine li luoghi sacri o adoperare arte de muratore, carpentiero, pittore o scalpellino, serà tenuto in bono conto.\n\nChi sappia leggere, scrivere et tenere conto de vendite, affitti, censi et instrumenti, venga: notari et scrivani troveranno opera per li affari de la comunità et de le possessioni.\n\nChi conosca l'arte de lo speziale o de la cura de le ferite potrà trovare opera presso lo castello et tra le famiglie de la terra.\n\nA Ozzano troveranno inoltre opera servi, garzoni et giornalieri disposti a lavorare secondo lo bisogno de la stagione.\n\nChi venga con strumenti propri, bestie da lavoro o arte conosciuta potrà trattare salario, vitto, alloggio o pagamento per giornata. Li homini de bona condotta saranno preferiti a li vagabondi.\n\nOzzano è borgo de castello, de mura, de chiese, de vigne, de campi, de pietra et de colline. Qui lo contadino può trovare terra, lo vignaiolo può trovare vigna, lo maestro d'arte può trovare committentia.\n\nBandito per voluntà de la comunità de Ozzano, a ciò che chi cerca possa trovare et chi lavora possa restare. Die vigesimo octavo Iunii, anno del Signore MCCCCXXX."
     }
   ]
 }

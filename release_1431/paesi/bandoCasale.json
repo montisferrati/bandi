@@ -5,8 +5,7 @@
     "note": "Release bandi - rev 3 volgare"
   },
   "title": "Tavola dei Bandi",
-  "updatedAt": "2026-09-15T12:00:00Z",
-  "dataAggiornamento": "MCCCCXXX",
+  "updatedAt": "2026-11-06T12:00:00Z",
   "infoLuogo": [
     { 
 	  "fazione": {
@@ -16,6 +15,15 @@
 	  "type": "Bando",
       "title": "De li mestieri che se cercano in Casal",
       "message": "Sappia ciascuno, homo et femina, che sta in Casal o che ci passa: per parte de lo magnifico vicario et de li spectabili consiglieri de la Terra de Casal, a nome de lo illustre et magnifico signor Zoanne Iacomo Paleologo, marchese de Monferrato, se fa bando publico ad ogni persona.\n\nLo signor nostro Marchese, la sua corte, lo conseglio et la cancelleria vegnono spesso in questa Terra de Casal. Cum loro vegnono cavalieri, doctori, notari, homini d'arme et le loro fameglie. Per questo cresce ogni dì lo bisogno de case, de victualia, de servitii et de bone arti.\n\nChi ha bona fama et sa fare arte trovarà lavoro in questa Terra.\n\nChi sa fare lo marangone, lo fabro, lo muratore, lo scalpellino venga.\n\nChi sa fare lo spiciale, lo sellaro, lo calzolaro, lo sartore venga.\n\nGarzoni diligenti et de bona fede sono ben recevuti.\n\nChi sa leggere, scrivere, tenere libri et computare conti, per servire ne li officii de la Comunità, se presenti.\n\nAl castello et a le mura se cercano homini per la guardia, per le bombarde, per tenere in ordine li fossi et le altre difese, perché la securità de questa Terra, cara al signor Marchese nostro et a la sua corte, è beneficio commune de tuto lo paese.\n\nLa glesia de Sancto Evasio, cum li suoi canonici, et li conventi de li Frati Minori et de Sancto Augustino hano besogno de mastri, lavoranti et servitiali per le opere et per lo culto divino.\n\nMercato se tene ogni septimana, et più fiere durante l'anno: se trafegano grani, vini, bestiame, sale et panni.\n\nCasal jace sopra la ripa del Po. Ogni dì passano navilii et burchielli. Chi sa governare barcha, chi sa portare et facchinare, chi sa guardare magazeni, venga.\n\nApresso lo porto lavora la compagnia de li calafati. Chi sa conzare stoppa et pexe, racconciare li scafi, serà recevuto a garzonato, et provata la peritia dinanti a li mastri, potrà essere facto mastro.\n\nChi sa tessere panni de lana, fustagni, bombace et tele venga. Se cercano tentori, cardatori et filaresse.\n\nHostarie, taverne et alberghi receveno forestieri ogni dì. Se cercano servitori, cozinieri et stallieri.\n\nA chi vene cum bona fama, voglia de lavorare et fidelità, serà dato conveniente salario secundo la sua arte, observando li statuti et le consuetudini de questa Terra.\n\nEt perché niuno possa allegare ignorantia, questo bando sia gridato a sono de tromba per le piaze et contrade, et affixo a la porta del palatio de la Comunità.\n\nBandito in Casal, die tertio mensis Maii, anno del Signore MCCCCXXX.\n\nPer comandamento de li spectabili signori vicario et consiglieri de la Comunità de Casal.\n\nEgo Georgius de Valperga, publicus imperiali auctoritate notarius et comunis Casalis cancellarius, scripsi et in fidem me subscripsi."
+    }
+  ],
+  "grida": [
+    {
+      "id": "bando_casale_occupata_1431",
+      "date": "die 10 mensis Decembris MCCCCXXXI",
+      "type": "Grida",
+      "titolo": "Grida de Francesco Sforza: Casale a lo duca de Milano",
+      "messaggio": "Se fa sapere a li homini de Casale che lo magnifico capitaneo Francesco Sforza, per comandamento de lo illustre duca de Milano Filippo Maria Visconti, ha preso possesso de la terra. Ciascuno attenda a le soe arte et a li soi traffichi in pace: chi sta quieto serà in sicurtà de la persona et de la roba. Le arme se consegnino entro tre dì a li officiali de lo duca; chi darà ricetto a gente d'arme de lo marchese serà punito secondo li ordini de la guerra."
     }
   ]
 }

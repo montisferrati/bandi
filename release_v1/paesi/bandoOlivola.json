@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoOlivola",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Olivola\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
     {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Olivola, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+      "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de le possessioni et de le vigne de Olivola",
+      "message": "Sappia ciascuno, homo et femina, che sta in Olivola o che ci passa: per voluntà de li signori Nemorsi et de li homini de Olivola se fa bando publico ad ogni persona.\n\nOlivola è terra picciola del Marchesato de Monferrato, posta sopra colle tra Ottiglio, Frassinello, Vignale et Casorzo, in contrata de vigne, campi et prati, con vie che menano verso Casale.\n\nOlivola fu per lungo tempo congiunta a Cella et a Frassinello ne la terra de li nobili de Cella. Ne l'anno MCCLXXVIII li marchesi de Monferrato la infeudarono separatamente a li signori Nemorsi, li quali erano ancora partecipi de la signoria de Cella et de Frassinello, et con quelle comunità restano congiunti per molte ragioni et possessioni anco hoggi.\n\nChi sa fare lo mastro da muro, chi sa fare lo scalpellino, venga: per la cura de le case, de le corti, de le cantine et de li tetti troverà committentia presso li possessori et li massari.\n\nChi sa fare lo marangone, chi sa fare lo fabro, venga: se cercano lavoranti de legname per travi, porte, carri et aratri, et fabri capaci de fare vomeri, zappe, falci et ferramenta.\n\nChi conosca l'arte de lo campo venga: le terre de Olivola domandano molte braccia. Massari, bifolchi, aratori, seminatori et messori sono richiesti secondo le stagioni.\n\nSono cercati ancora massari et fattori capaci de reggere una possessione per conto de li signori Nemorsi o de li altri possessori, et de tenere conto de le sementi, de li raccolti et de le bestie.\n\nChi conosca l'arte de la vigna venga: le vigne de Olivola et de le contrade vicine dano opera ne la bona stagione. Vignaioli, potatori et garzoni sono cercati per zappare la terra, porre pali, legare le viti, custodire l'uva, vendemiare et condurre lo mosto a la cantina.\n\nChi sappia governare buoi, vacche, cavalli, pecore et altre bestie, chi sa fare lo bovaro, chi sa fare lo stalliero, venga: troverà opera presso li possessori de le possessioni.\n\nLi piccoli boschi et le siepi de la terra dano opera a chi sappia tagliare fascine, legna da ardere et pali da vigna, et condurre li carichi verso le case et le cantine.\n\nChi sa fare lo mugnaro, chi sa fare lo fornaro, venga: la terra ha bisogno de chi macini lo grano et tenga cura del forno.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che sappiano transportare grano, vino, legna, pietra, sale et altre robbe tra Olivola, Frassinello, Ottiglio, Vignale, Casorzo, Cella et Casale.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, chi sa fare lo conciatore, venga: le famiglie hano bisogno de panni, scarpe et corregge.\n\nLa giesa de Sancti Petro et Paulo de Olivola, che ne le scritture de le decime è nominata ecclesia de Olivola et priorato, ha bisogno de persone che sappiano custodire li arredi, preparare cere et lumi et prestare aiuto ne le feste et ne li servitii divini. La terra appartiene a la diocesi de Vercelli et a la pieve de San Vittore de Rosignano.\n\nChi sappia leggere, scrivere et tenere conto de vendite, affitti, censi et instrumenti troverà opera presso li possessori, lo priorato et li homini de la comunità.\n\nPoi che Olivola è terra picciola, se cercano persone fidate per custodire li raccolti, li bestiami et le robbe, et per avvisare le case de qualche pericolo.\n\nChi conosca l'arte de lo speziale o de la cura de le ferite potrà trovare opera presso le famiglie et li viandanti.\n\nA Olivola troveranno inoltre opera servi, garzoni et giornalieri disposti a lavorare secondo lo bisogno de la stagione.\n\nChi venga con strumenti propri, bestie da lavoro o arte conosciuta potrà trattare salario, vitto, alloggio o pagamento per giornata. Li homini de bona condotta saranno preferiti a li vagabondi.\n\nOlivola è terra de coline, de campi, de vigne, de corti et de giesa antica. Qui lo contadino può trovare terra, lo vignaiolo può trovare vigna et lo maestro d'arte può trovare committentia.\n\nBandito per voluntà de li signori Nemorsi et de li homini de Olivola, a ciò che chi cerca possa trovare et chi lavora possa restare. Die vigesimo sexto Martii, anno del Signore MCCCCXXX."
     }
   ]
 }

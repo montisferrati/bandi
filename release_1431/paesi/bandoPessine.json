@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoPessine",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Pessine\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
-    {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Pessine, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
+    { 
+	  "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De la guardia et de le opere del castello de Pessine",
+      "message": "Sappia ciascuno, homo et femina, che sta in Pessine o che ci passa: per voluntà de lo castellano et de li homini de Pessine se fa bando publico ad ogni persona.\n\nPessine è cantone de Odalengo Piccolo, terra de lo Marchesato de Monferrato, posto sopra la collina ove sta lo castello che porta scolpita, sopra la sua porta, la pietra con l'anno MCCCLXXXVI.\n\nQuesto castello è, tra li edifici fortificati del territorio de Odalengo, lo più degno de tal nome, ché la sua posizione guarda le vie et li cantoni d'intorno. Per questo, in tempo de guerra, de scorreria o de grave paura, li homini de Odalengo Grande, de Odalengo Piccolo et de le altre contrade vicine possono essere condotti qui per la custodia loro et de le robbe più necessarie, secondo lo comando de li officiali.\n\nChi sa fare lo mastro da muro, chi sa fare lo scalpellino, chi sa fare lo fabro, venga: lo castello, le sue mura, le torri et lo portale domandano cura continua. Chi sappia riparare petra, calcina, tetti, porte et serrature troverà qui comittentia stabile.\n\nHomini de bona fama et de fede provata sono cercati per la guardia de la porta et de le mura, specialmente ne li tempi de maggior pericolo, quando lo castello debba accogliere genti et beni de le contrade vicine.\n\nChi conosca l'arte de lo campo venga: le terre intorno a Pessine, lavorate a biada et a vigna, domandano massari, aratori, seminatori et vignaioli secondo le stagioni.\n\nLi boschi che circondano la collina danno legname et pascolo a chi sappia tagliare fascine, condurre carbone et custodire bestie al pascolo, con respecto de li diritti de la comunità.\n\nChi sappia condurre carri et bestie da soma verso Odalengo, Villadeati, Castelletto Merli et le terre vicine troverà opera secondo lo bisogno de li homini de Pessine.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, venga: le famiglie hano bisogno de panni et de scarpe.\n\nPer la devotione, li homini de Pessine se riferiscono a la giesa de San Piero, ne lo vicino cantone de Serra, parrochiale più antiqua de queste contrade.\n\nPessine non è terra de grande populo, ma è loco forte et ben posto, ove chi lavora con bona fede trova sempre pane et rifugio securo.\n\nBandito per voluntà de lo castellano et de li homini de Pessine, a ciò che chi cerca possa trovare et chi lavora possa restare. Die undecimo Octobris, anno del Signore MCCCCXXX."
     }
   ]
 }

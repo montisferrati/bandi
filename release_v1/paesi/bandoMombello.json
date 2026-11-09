@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoMombello",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Mombello\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
     {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Mombello, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+      "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de le strade et de lo traffico de Mombello",
+      "message": "Sappia ciascuno, homo et femina, che sta in Mombello o che ci passa: per voluntà de la comunità de Mombello se fa bando publico ad ogni persona.\n\nMombello è terra antiqua de lo Monferrato, tenuta directamente da li marchesi Paleologi, sença signore intermedio. Sta su le vie che menano a lo Po, a la Stura, a Casal, a Camino, a Gabiano, a Crea et a Moncalvo.\n\nNon è terra raccolta in un solo borgo, ma in più cantoni — Pozzengo, Zenevreto, Morsingo et altri — uniti da strade, campi, vigne et pascoli.\n\nLo pedaggio de Mombello se riscote da la comunità, per patente marchionale de l'anno MCCCLXXXV, su le mercantie che passano fra lo Po et la Stura, da Pontestura a Robella et Brosasco.\n\nManuali et lavoranti: se cercano per mantenere vie, ponti, guadi et passaggi.\n\nChi sa fare lo mastro da muro, lo marangone o lo fabro venga: le case, li fienili et li cantoni hanno besogno de tetti, muri, porte, travature, zappe, vomeri, falci, chiavi et ferramenti da carro.\n\nCarrettieri et mulattieri: transportino biade, vino, legna, pietra et sale tra Mombello, lo Monferrato et le terre oltre lo Po, conoscendo guadi et passaggi d'acqua.\n\nStallieri et garzoni: governino le bestie de li viandanti. Sellai, calzolai et conciatori: acconcino scarpe, corregge, selle et finimenti.\n\nMassari, bifolchi, aratori, seminatori et messori: li campi tra colli et valli domandano ogni anno molte braccia in ogni cantone.\n\nVignaioli et potatori: legate le viti, custodite l'uva et conducete lo mosto a la cantina.\n\nPastori, bovari et falciatori: li prati a Stura, li boschi et li incolti danno lavoro a chi custodisce le bestie et ripone lo fieno. Boscaroli et carbonari: legname et fascine secondo la stagione.\n\nFornari et mugnai: la terra ha besogno de farina et de pane. Tessitori et filatrici de lana, lino et canapa: se cercano panni semplici per le famiglie.\n\nLa pieve de San Michele de Meda, la giesa de San Piero de Mombello et la giesa de Zenevro cercano chi sa custodire li arredi, preparare cere et lumi et aiutare ne le feste. Chierici et scrivani: stiano pronti per tenere conto de le rendite et de le decime.\n\nLo hospitale de Gamenella, presso la Stura, ha besogno de chi sappia servire li poveri et portar viveri a li pellegrini.\n\nSpeciali et medici da piaghe: troveranno opera tra le famiglie de li cantoni.\n\nServi, garzoni et giornalieri troveranno lavoro secondo la stagione, in specie ne la mietitura, ne la semina, ne la vendemmia et ne la cura de le strade.\n\nChi viene con strumenti, bestie o arte conosciuta tratti salario, vitto, alloggio o paga a giornata avanti l'opera. Li homini de bona condotta serano preferiti a li vagabondi.\n\nMombello è terra de molti cantoni, campi, vigne, boschi et passaggi: lo lavoratore trova pane, lo mercante transito.\n\nBandito per voluntà de la comunità de Mombello, a ciò che chi cerca possa trovare, chi commercia possa passare et chi lavora possa restare. Die vigesimo octavo Iulii, anno del Signore MCCCCXXX."
     }
   ]
 }

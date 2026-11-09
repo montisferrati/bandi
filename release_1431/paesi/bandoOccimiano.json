@@ -2,24 +2,20 @@
   "_metaDatiJson": {
     "nomeJson": "bandoOccimiano",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Occimiano\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
-    {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Occimiano, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
+    { 
+	  "fazione": {
+        "stato": "Ducato di Milano",
+        "dinastia": "Visconti",
+		"notaFazione": "Attribuzione a Milano = ricostruzione plausibile, NON dato documentato. Gli Incisa (marchesi della Rocchetta), investiti di Occimiano nel 1393 da Teodoro II (Prato 1915), nel 1430 avevano prestato aderenza al ducato milanese (scheda Cerro Tanaro, Centro Casalis). Prato scrive che tra il 1400 e il 1434 il feudo sarebbe stato occupato da Francesco Sforza (condizionale, finestra troppo ampia per fissare il 1430). Il 19 marzo 1434 il marchese Giovanni Giacomo reinveste Febo d'Incisa. La sovranita legale restava monferrina: i privilegi della comunita del 1374 furono riconfermati dai marchesi nel 1445. Alternativa prudente: Marchesato di Monferrato / Paleologi, con feudo conteso."
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de le mura et de le acque de Occimiano",
+      "message": "Sappia ciascuno, homo et femina, che sta in Occimiano o che ci passa: per voluntà de la comunità de Occimiano se fa bando publico ad ogni persona.\n\nOccimiano è terra posta fra Casale, Borgo San Martino, Pomaro, Giarole, Lu, Mirabello et Conzano, in luogo attraversato da vie, campi, acque et possessioni. Nel territorio furono trovati segni de antico abitato et iscrizioni de tempi romani. Lo loco appartenne in passato a signori propri, chiamati marchesi de Occimiano, poi entrò sotto la signoria de li marchesi de Monferrato.\n\nNel tempo presente, mentre le ragioni de lo feudo restano contese, la comunità governa se stessa per antico privilegio, con podestà proposto da li homini de Occimiano. Occimiano è borgo fortificato, con mura, fossati, porte et castello. La cinta protegge le case, li homini, le botteghe et le robbe de la terra.\n\nChi sa fare lo mastro da muro, chi sa fare lo scalpellino, chi sa fare lo fornaxaro, venga: per la cura de le fortificationi troverà committentia presso la comunità et presso li possessori de le case. Chi sappia riparare mura, torri, porte, fossati, ponti, tetti, cammini et pozzi troverà comittentia conveniente. Sono cercati ancora homini che sappiano scavare, rialzare et pulire li fossati, mantenere li argini et governare le acque che danno forza a li mulini.\n\nLe porte de San Valerio, de San Vitale et de Villa (dicta anco San Nazzaro), con la Porta Nova verso levante, domandano guardia et manutentione. Si cercano portinari, sentinelle, guardie, messi et famigli fidati. Chi sappia custodire armi, sorvegliare le entrate, accompagnare persone et condurre messaggi potrà essere ricevuto al servitio de la terra.\n\nLi fabri et ferraioli potranno trovare assai lavoro: vomeri, zappe, vanghe, falci, chiavi, cardini et ferramenti da porta, et chi sappia ferrare cavalli, muli et buoi.\n\nChi sa fare lo marangone, chi sa fare lo carpentiero, venga: se cercano lavoranti de legname per travi, porte, carri et aratri, et chi sappia tagliare legna, preparare pali da vigna et carbone.\n\nChi conosca l'arte de lo campo venga: le terre del districtus de Occimiano, de Grana, Baldesco, Motta, Braida et de le altre contrade domandano molte braccia. Massari, bifolchi, aratori, seminatori et messori sono richiesti secondo le stagioni.\n\nChi conosca l'arte de la vigna venga: le coline de Occimiano sono adatte a le vigne. Vignaioli, potatori et garzoni sono cercati per zappare, porre pali, custodire l'uva et condurre lo mosto a la cantina.\n\nChi sappia governare buoi, vacche, cavalli, pecore et altre bestie, chi sa fare lo bovaro, chi sa fare lo mandriano, venga: troverà opera presso li possessori de le terre.\n\nLa Roggia Molinara et li altri fossi, canali et corsi d'acqua domandano homini capaci de manutentione. Chi sappia pulire li alvei, rialzare sponde, riparare ponti et governare chiuse troverà opera secondo lo bisogno de li mulini, de li fossati et de li campi.\n\nChi sa fare lo mugnaro, chi sa fare lo fornaro, venga: la terra ha bisogno de chi macini lo grano et tenga cura del forno.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che sappiano transportare grano, vino, farina, legna, pietra, sale et altre robbe tra Occimiano, Casale, Lu, Giarole, Pomaro et Borgo San Martino.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, chi sa fare lo conciatore, venga: le famiglie et li viandanti hano bisogno de panni, scarpe et corregge.\n\nLo priorato de San Vitale, de antica origine et legato a li monaci de Cluny, ha bisogno de homini che sappiano custodire li beni et curare li campi. Li monaci hano sofferto li danni de le guerre et non sempre abitano stabilmente fuori del borgo, ma li beni de lo priorato richiedono cura et lavorazione.\n\nLa chiesa de San Valerio et li altri luoghi de devotione de la contrata hano bisogno de persone che sappiano custodire li arredi, preparare cere et lumi et prestare aiuto ne le feste et ne li servitii divini.\n\nPer li affari de la comunità sono richiesti notai, scrivani et homini capaci de leggere, scrivere et tenere conto de vendite, affitti, censi et instrumenti.\n\nChi conosca l'arte de lo speziale o de la cura de le ferite potrà trovare opera presso lo castello et tra le famiglie de la terra.\n\nA Occimiano troveranno inoltre opera servi, garzoni et giornalieri disposti a lavorare secondo lo bisogno de la stagione.\n\nChi venga con strumenti propri, bestie da lavoro o arte conosciuta potrà trattare salario, vitto, alloggio o pagamento per giornata. Li homini de bona condotta saranno preferiti a li vagabondi.\n\nOccimiano è terra de mura, de fossati, de porte, de campi, de vigne, de acque et de mulini. Qui lo contadino può trovare terra, lo mugnaio può trovare acqua et lo fabbro può trovare committentia.\n\nBandito per voluntà de la comunità de Occimiano, a ciò che chi cerca possa trovare et chi lavora possa restare. Die decimo septimo Novembris, anno del Signore MCCCCXXX."
     }
   ]
 }

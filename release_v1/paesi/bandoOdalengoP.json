@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoOdalengoP",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Odalengo Piccolo\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
-    {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Odalengo Piccolo, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
+    { 
+	  "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li mestieri et de li cantoni de Odalengo Piccolo",
+      "message": "Sappia ciascuno, homo et femina, che sta in Odalengo Piccolo o che ci passa: per voluntà de la comunità de Odalengo Piccolo se fa bando publico ad ogni persona.\n\nOdalengo Piccolo, dicto Audalingo in uno placito de l'anno CMXL, è terra de lo Marchesato de Monferrato posta sopra le coline a la dextra de la Stura, confinante con Odalengo Grande, Cerrina, Villadeati, Castelletto Merli et Alfiano. Fin a lo principio de lo secolo passato, le scritture non distinguevano bene questa terra da la sua vicina et maggiore, chiamandole insieme Oddalengo; poi li marchesi scrissero separatamente a l'una et a l'altra comunità.\n\nIn tempi antiqui lo loco fo donato al vescovo de Vercelli da lo imperatore Enrico, con l'arimannia et lo servitio che pertenea al comitato de Odalengo. Ma, come se dice ne le cronache, ne l'anno MCLXIV lo imperatore Federico donò Odalengo al marchese Guglielmo de Monferrato, et da allora questa terra segue le sorte de la casa Paleologa. Odalengo Piccolo non fa corpo de signoria feudale: la terra è tenuta directamente da lo marchese, sença intermediario.\n\nOdalengo Piccolo è terra de molti cantoni, dicti Vicinato, Pessine, Marco, Serra, Casa de Dorati et Casa de Palmari, sparsi sopra le coline sença uno solo concentrico. Per ciò sono richiesti homini capaci de mantenere le vie, li ponti et li passaggi tra uno cantone et l'altro.\n\nChi sa fare lo mastro da muro, chi sa fare lo scalpellino, venga: lo castello de Pessine et le case fortificate de li altri cantoni hano bisogno de cura continua. Chi sappia riparare mura, torri, tetti et fondamenti troverà comittentia presso li possessori et la comunità.\n\nChi sa fare lo marangone, chi sa fare lo fabro, venga: se cercano lavoranti de legname et fabri capaci de fare vomeri, zappe, falci et ferramenta.\n\nChi conosca l'arte de lo campo venga: le terre de Odalengo domandano braccia per la semina, la cura de le biade et la ricolta, secondo le stagioni et secondo li cantoni.\n\nChi conosca l'arte de la vigna venga: le coline sono in parte coltivate a vigna, et vignaioli, potatori et garzoni troveranno patto equo presso li possessori.\n\nLi boschi de la terra, cedui et tagliati ogni oto o nove anni, danno legname et pascolo. Chi sa fare lo boscarolo, chi sa fare lo carbonaro, chi sa custodire bestie al pascolo, venga: troverà qui lavoro secondo la stagione, con respecto de li boschi communi et de li diritti de ogni cantone.\n\nChi sa fare lo mugnaro venga: la comunità ha uno mulino che macina con la caduta de le acque pluviali sopra lo torrente.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che sappiano transportare grano, vino, legna et altre robbe tra Odalengo, Villadeati, Castelletto Merli, Alfiano et le terre vicine.\n\nChi sa fare lo tessitore, chi sa fare lo calzolaro, venga: le famiglie hano bisogno de panni et de scarpe.\n\nLa giesa de San Piero, ne lo cantone de Serra, è la più antiqua parochiale de questa terra et serve anco le contrade de Palmaro et de li Capitani. Chi sappia custodire lo luogo sacro, preparare cere et lumi et prestare aiuto ne li servitii divini serà tenuto in bono conto. La terra appartiene ancora a la diocesi de Vercelli, poiché quella de Casale non è stata ancora costituita.\n\nChi sappia leggere, scrivere et tenere conto de vendite, affitti et instrumenti troverà opera per li affari de la comunità.\n\nA Odalengo Piccolo troveranno inoltre opera servi, garzoni et giornalieri disposti a lavorare secondo lo bisogno de la stagione.\n\nChi venga con strumenti propri, bestie da lavoro o arte conosciuta potrà trattare salario, vitto, alloggio o pagamento per giornata. Li homini de bona condotta saranno preferiti a li vagabondi.\n\nOdalengo Piccolo è terra de cantoni sparsi, de boschi, de vigne et de coline tranquille. Qui lo contadino può trovare terra et lo maestro d'arte può trovare committentia.\n\nBandito per voluntà de la comunità de Odalengo Piccolo, a ciò che chi cerca possa trovare et chi lavora possa restare. Die trigesimo Octobris, anno del Signore MCCCCXXX."
     }
   ]
 }

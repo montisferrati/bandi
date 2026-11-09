@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoRoncaglia",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Roncaglia\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
     {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Roncaglia, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+      "fazione": {
+        "stato": "Marchesato di Monferrato",
+        "dinastia": "Paleologi"
+      },
+      "type": "Bando",
+      "title": "De li lavori de campagna et de le possessioni de Roncaglia",
+      "message": "Sappia ciascuno, homo et femina, che cerca opera honesta et mercede convenevole: per voluntà de li homini et possessori de Roncaglia, sotto la giurisdictione de Rosignano, se fa bando publico ad ogni persona.\n\nRoncaglia, dicta Roncalia ne le scritture de l'anno MCCCXLVIII, non è borgo né castello, ma contrada de campi et de case sparse, posta ne lo distretto de Rosignano, tra le terre de Rosignano, Conzano, Camagna et Terruggia, ne lo Marchesato de Monferrato.\n\nQui non è comunità separata né chiesa propria: li homini de Roncaglia appartengono a lo distretto de Rosignano, sotto la signoria de lo marchese. Per le cose de l'anima se va a la pieve de San Vittore de Rosignano, ne la diocesi de Vercelli.\n\nChi cerca opera non cerchi qui grande mercato né corte de signore, ma domandi presso le case et li massari: lo maggior bisogno è de braccia per la terra, de homini che sappiano governare le bestie et de persone fidate per custodire li fructi de la fatica.\n\nChi sa fare lo zappatore, chi sa fare lo aratore, lo seminatore, lo messore, venga: chi sappia preparare lo terreno, nettare li campi da le male herbe, mietere, battere le biade et riporre lo grano a l'asciutto potrà trattare opera per giornata o per stagione.\n\nChi sa fare lo bifolco, chi sappia condurre li buoi, reggere l'aratro et governare li gioghi, venga: serà tenuto in bono conto. Se accolgono ancora garzoni per recare acqua et foraggio, nettare le stalle et aiutare ne li lavori più gravosi.\n\nChi sia massaro de provata diligentia potrà cercare possessione da lavorare secondo lo patto concordato con chi tiene la terra: se richiedono cura de le sementi, custodia de li raccolti et fede ne lo rendere li fructi et le parti dovute. Chi sappia tenere conto de li sacchi, de le bestie et de le giornate mostri la sua pratica.\n\nChi sa fare lo falciatore, chi sa fare lo custode de bestiame, venga: se cercano homini esperti ne lo raccogliere et riporre lo fieno, et capaci de condurre li animali sença danno a li campi altrui. Chi prenda bestie in custodia ne abbia cura et renda conto a chi gliele affida.\n\nNe le terre che se prestano a vigna se cercano potatori, legatori et lavoranti de vendemia per porre li pali, legare le viti, custodire l'uva et portare le bigonce, quando la stagione lo domanda.\n\nChi sa fare lo fabro, chi sappia racconciare vomeri, zappe, vanghe, falci, roncole, chiodi, cardini et serrature, venga: potrà essere chiamato da le case et da le possessioni, et chi sappia ferrare le bestie da viaggio serà gradito.\n\nChi sa fare lo marangone, lo carpentiero, venga: se cercano lavoranti per racconciare carri, ruote, gioghi, aratri, porte, travi et coperture. Chi sa fare lo bottaio racconci botti, mastelli et secchi, et chi intreccia ceste et canestri serva per lo trasporto de li raccolti et de le provviste.\n\nChi sa fare lo mastro da muro, venga: per le case, le stalle et li luoghi ove se conservano li raccolti servono homini capaci de riparare muri, fondamenti et tetti, et manuali che sappiano impastare calcina et condurre pietra, legname et coppi.\n\nChi sappia nettare fossi et scoli, racconciare li camini campestri et mantenere liberi li passaggi verso li campi venga: chi conduce carri carichi sença guastare vie, siepi et possessioni altrui serà preferito.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che portino biade a macinare, recino farina a le case et conducano fieno, legna et materiali verso Rosignano, Casale et le terre vicine. Lo carico sia ben custodito et consegnato secondo lo patto, sença sottrarre né mutare le robbe affidate.\n\nChi conosca l'arte de lo pane venga: se cerca opera ne la preparatione de la farina, ne lo impastare et ne lo cuocere secondo lo bisogno de le case, et garzoni fidati per condurre li sacchi a macinare et riportarli, rendendo conto de quanto ricevuto et consegnato.\n\nChi sappia filare, cucire et racconciare panni potrà cercare opera presso le famiglie, per tele da casa, sacchi da biada, camicie et panni da lavoro; et chi sa fare lo calzolaro servirà per scarpe, corregge, cinture et finimenti.\n\nSe cercano servi, fantesche et garzoni per la cucina, lo bucato, la cura de la casa, la custodia de le provviste et li servitii de la stalla.\n\nPer la custodia de li raccolti, de li bestiami et de le provviste sono utili persone fidate: chi sappia recare lettere, accompagnare uno carico o dare aviso de danni et pericoli troverà servitio secondo la necessità, sença che ciò importi soldo continuo né officio d'arme.\n\nChi sappia leggere, scrivere et fare conti potrà aiutare a registrare giornate, spese, affitti et consegne. Per li contratti et li instrumenti che richiedono publica fede se ricorra a notaio legittimo, secondo li diritti et le consuetudini vigenti.\n\nChi cerca opera venga a trattare con li possessori et li massari, dichiarando la sua arte, li strumenti che reca et lo tempo per lo quale può servire. Mercede, vitto, alloggio et ogni parte de fructo siano concordati avanti che lo lavoro abbia principio, acciò che non nasca contesa tra le parti.\n\nRoncaglia domanda soprattutto buona mano, diligentia et fede ne lo patto. Chi sappia lavorare la terra, governare le bestie, custodire li raccolti o racconciare li strumenti necessari a la campagna potrà qui cercare pane et honesto guadagno.\n\nBandito per voluntà de li homini et possessori de Roncaglia, sotto la giurisdictione de Rosignano, a ciò che chi cerca possa trovare et chi serve con fede possa avere la mercede pattuita. Die octavo Iulii, anno del Signore MCCCCXXX."
     }
   ]
 }

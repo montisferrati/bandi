@@ -2,24 +2,19 @@
   "_metaDatiJson": {
     "nomeJson": "bandoRefrancore",
     "repoJson": "bandi",
-    "note": "Release bandi"
+    "note": "Release bandi - rev 3 volgare"
   },
-  "title": "Refrancore\nTavola dei Bandi",
-  "updatedAt": "2026-04-15T12:00:00Z",
-  "dataAggiornamento": "MCDXXXIV",
-  "bando": [
+  "title": "Tavola dei Bandi",
+  "updatedAt": "2026-09-15T12:00:00Z",
+  "infoLuogo": [
     {
-      "date": "15-04-2026",
-      "type": "BANDO PUBBLICO",
-      "title": " ",
-      "message": "A tutti gli abitanti di Refrancore, salute e grazia.
-\nSia noto ad ogni uomo, donna e figlio di questa terra che Noi, per volontà divina e per il bene comune del Marchesato del Monferrato, abbiamo deliberato che la città di Casale sia d'ora innanzi proclamata Città Capitale del nostro dominio.
-\nIn essa risiederanno il nostro Consiglio, la nostra Corte e la nostra giustizia.
-\nChe ciascuno si rechi a Casale con animo fiero, ché grande onore è toccato a questa città e, con essa, a tutto il popolo del Monferrato.
-\nDatum sub sigillo nostro,
-die III mensis Maii
-\nGian Giacomo Paleologo
-Marchio Montisferrati"
+      "fazione": {
+        "stato": "Ducato di Milano",
+        "dinastia": "Visconti"
+      },
+      "type": "Bando",
+      "title": "De li mestieri, de lo ricetto et de le terre de Refrancore",
+      "message": "Sappia ciascuno, homo et femina, che cerca opera honesta et mercede convenevole: per voluntà de li homini de Refrancore se fa bando publico ad ogni persona.\n\nRefrancore, ricordata già ne l'anno MCXCVII, è terra de confine, posta tra Annone, Quattordio, Castagnole, Montemagno et Viarigi, non lunge da Asti, ne la contrata ove s'incontrano le ragioni de lo Stato de Milano, de lo Monferrato et de lo contado de Asti. La terra fo già pertinentia de lo castello de Annone.\n\nNe la parte alta de la terra sta lo piccolo castello, con due torri, et le case d'intorno fanno cinta, con la torre posta a custodia de lo ingresso: lo ricetto domanda cura diligente. Chi sa fare lo mastro da muro, chi sa fare lo marangone, chi sa fare lo manuale, venga: se cercano homini che sappiano racconciare muri, coperture, usci et serraglie, porre pietra et mattoni, impastare calcina, acconciare fondamenti, tetti et scoli.\n\nChi sa fare lo carpentiero, chi sa fare lo fabro, venga: travi, assi, scale, carri, ruote, gioghi et aratri domandano buona mano, et li fabri racconcino vomeri, zappe, vanghe, falci, roncole, chiodi, cardini et serrature, et ferrino cavalli et muli.\n\nChi conosca l'arte de lo campo venga: contadini, bifolchi, aratori, seminatori, zappatori et messori troveranno opera presso li possessori et li massari, secondo le stagioni. Chi sia massaro de provata diligentia potrà trattare una possessione secondo lo patto convenuto, con cura de le sementi, custodia de li raccolti et fede ne lo rendere li fructi et le parti dovute.\n\nNe le terre che se prestano a vigna se cercano ancora potatori, zappatori, legatori et garzoni per porre li pali, legare le viti, custodire l'uva et vendemmiare. Chi sa fare lo bottaio racconci botti, mastelli et secchi, et chi intreccia ceste serva per lo trasporto de li raccolti.\n\nChi sa fare lo bovaro, chi sa fare lo pastore, chi sa fare lo falciatore, venga: se cercano homini per custodire le bestie, condurle al pascolo, tagliare et riporre lo fieno, sença danno a li campi altrui. Nullo però tagli legna, né raccolga, né conduca bestie sopra beni altrui sença licentia de chi ne tiene ragione.\n\nChi sappia nettare fossi et scoli, rimuovere terra et sassi et racconciare li passaggi venga: li camini tra le case, li campi et le terre vicine domandano manutentione.\n\nChi sa fare lo carrettiero, chi sa fare lo mulattiero, venga: se domandano homini che portino biade a macinare, recino farina a le case et conducano fieno, legna, sale et ferramenti verso Asti, Felizzano, Annone et le terre vicine. Lo carico sia custodito et consegnato secondo lo patto, sença sottrarre né mutare le robbe affidate.\n\nChi sa fare lo mugnaro, chi sa fare lo fornaro, venga: presso chi tiene molino o forno ne la contrata se cerca servitio, et garzoni per condurre li sacchi et preparare la legna, rendendo conto de quanto ricevuto et riportato.\n\nChi sa fare lo calzolaro, chi sa fare lo sellaio, chi sa fare lo tessitore, venga: scarpe, corregge, selle, briglie, tele da casa, sacchi da biada et vestimenti da lavoro hanno bisogno de buona mano, tanto nel fare quanto nel racconciare.\n\nSe accolgono ancora cuochi, fantesche, lavandare, servi et garzoni per la mensa, lo bucato, le stalle et la custodia de le robbe.\n\nPer la custodia de lo ingresso de lo ricetto, de li raccolti et de li beni affidati sono utili homini fidati: chi sappia vegliare, dare aviso de pericolo, recare lettere o accompagnare uno carico potrà trovare servitio secondo la necessità; nullo però intenda che sia promesso soldo continuo d'arme.\n\nLa giesa de San Martino, che se crede posta presso lo castello, et li altri luoghi sacri de la terra possono dare opera a chi sappia mantenere tetti, porte, arredi et suppellettili, preparare cere et lumi et assistere ne li servitii necessari.\n\nChi sappia leggere, scrivere et fare conti potrà aiutare a registrare spese, giornate, affitti et consegne. Per vendite, locazioni, procure et altri instrumenti che domandano publica fede se ricorra a notaio legittimo.\n\nChi cerca opera venga a trattare con li possessori et li massari, dichiarando la sua arte, li strumenti che reca et lo tempo per lo quale può servire. Mercede, vitto, alloggio et ogni parte de fructo siano concordati avanti che lo lavoro abbia principio, acciò che non nasca contesa tra le parti.\n\nRefrancore domanda buona mano ne li campi, diligentia ne le case et cura de lo ricetto. Chi sappia lavorare con honestate, custodire le robbe affidate et mantenere fede a lo patto potrà qui cercare pane et honesto guadagno.\n\nBandito per voluntà de li homini de Refrancore, a ciò che chi cerca possa trovare et chi serve con fede possa avere la mercede pattuita. Die secundo Septembris, anno del Signore MCCCCXXX."
     }
   ]
 }
