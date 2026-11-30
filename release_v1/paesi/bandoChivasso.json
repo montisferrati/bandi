@@ -2,10 +2,10 @@
   "_metaDatiJson": {
     "nomeJson": "bandoChivasso",
     "repoJson": "bandi",
-    "note": "Release bandi - rev 3 volgare"
+    "note": "Release bandi"
   },
   "title": "Tavola dei Bandi",
-  "updatedAt": "2026-11-03T12:00:00Z",
+  "updatedAt": "2026-11-25T12:00:00Z",
   "infoLuogo": [
     { 
 	  "fazione": {
@@ -22,99 +22,99 @@
       "id": "bandoChivasso_ripresa_guerra",
       "date": "die 15 mensis Februarii MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Guerra tra Venezia et lo Visconti",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che è ripresa la guerra tra la Signoria de Venezia et lo duca de Milano, Filippo Maria Visconti. Per comandamento de lo marchese Zoanne Iacomo, le terre de confine siano vigilate de dì et de nocte, et ciascuno tegna pronte le sue arme. Le scorrerie de li nemici sono già cominciate: nessuno exca da le mura senza besogno."
+      "title": "Guerra tra Venezia et lo Visconti",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che è ripresa la guerra tra la Signoria de Venezia et lo duca de Milano, Filippo Maria Visconti. Per comandamento de lo marchese Zoanne Iacomo, le terre de confine siano vigilate de dì et de nocte, et ciascuno tegna pronte le sue arme. Le scorrerie de li nemici sono già cominciate: nessuno exca da le mura senza besogno."
 	},
 	{
       "id": "bandoChivasso_cocconato",
       "date": "die 20 mensis Aprilis MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Arme contro li alleati de lo Visconti",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo, con lo assenso de la Signoria de Venezia, ha mosso le arme contro le terre de li signori de Cocconato, de li Turco et de lo vescovo de Asti, alleati de lo duca de Milano. Per comandamento de lo marchese, li homini atti a le arme stiano pronti ad ogni chiamata, et nessuno dia aiuto o ricetto a li nemici de lo Marchesato. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Arme contro li alleati de lo Visconti",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo, con lo assenso de la Signoria de Venezia, ha mosso le arme contro le terre de li signori de Cocconato, de li Turco et de lo vescovo de Asti, alleati de lo duca de Milano. Per comandamento de lo marchese, li homini atti a le arme stiano pronti ad ogni chiamata, et nessuno dia aiuto o ricetto a li nemici de lo Marchesato. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_patto_segreto",
       "date": "die 24 mensis Maii MCCCCXXXI",
       "type": "Grida",
-      "titolo": "De le novelle sparse et de la guardia",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che corrono voci de male intese tra signori forestieri contra la pace et lo stato de lo Marchesato. Per comandamento de lo illustre signor Zoanne Iacomo, nessuno sparga novelle in piazza, in taverna o per le strade senza autorità; chi sa cosa vera, la dica a lo capitaneo. Le guardie ne le porte et ne le mura siano tenute con diligentia, et li forestieri che vengono da Milano o da Torino se presentino a lo capitaneo prima de entrare in terra. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "De le novelle sparse et de la guardia",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che corrono voci de male intese tra signori forestieri contra la pace et lo stato de lo Marchesato. Per comandamento de lo illustre signor Zoanne Iacomo, nessuno sparga novelle in piazza, in taverna o per le strade senza autorità; chi sa cosa vera, la dica a lo capitaneo. Le guardie ne le porte et ne le mura siano tenute con diligentia, et li forestieri che vengono da Milano o da Torino se presentino a lo capitaneo prima de entrare in terra. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_attacco_asti",
       "date": "die 16 mensis Iunii MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Le arme tornino a li alloggiamenti",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che, per comandamento de lo illustre signor Zoanne Iacomo, le genti d'arme tornino a li loro alloggiamenti et nessuno mova arme senza ordine de lo capitaneo. Nessuno molesti li subditi de lo illustre duca de Savoia, nostro cognato: li mercatanti et li viandanti che vengono da Torino et da le terre sabaude possano passare et mercare in pace, presentandosi a la porta. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Le arme tornino a li alloggiamenti",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che, per comandamento de lo illustre signor Zoanne Iacomo, le genti d'arme tornino a li loro alloggiamenti et nessuno mova arme senza ordine de lo capitaneo. Nessuno molesti li subditi de lo illustre duca de Savoia, nostro cognato: li mercatanti et li viandanti che vengono da Torino et da le terre sabaude possano passare et mercare in pace, presentandosi a la porta. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_lutto_savoia",
       "date": "die 17 mensis Augusti MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Lutto per lo principe de Piemonte",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che è passato de questa vita in Torino lo illustre Amedeo, principe de Piemonte, figlio de lo illustre duca de Savoia, nostro cognato, et nepote de lo marchese. Per comandamento de lo illustre signor Zoanne Iacomo, ne le chiese de Chivasso se dicano messe per l'anima soa; per tre giorni se sospendano feste, balli et giochi publici, et le campane suonino a morto a l'ora de vespero. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Lutto per lo principe de Piemonte",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che è passato de questa vita in Torino lo illustre Amedeo, principe de Piemonte, figlio de lo illustre duca de Savoia, nostro cognato, et nepote de lo marchese. Per comandamento de lo illustre signor Zoanne Iacomo, ne le chiese de Chivasso se dicano messe per l'anima soa; per tre giorni se sospendano feste, balli et giochi publici, et le campane suonino a morto a l'ora de vespero. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_spedizione_genova",
       "date": "die 27 mensis Augusti MCCCCXXXI",
       "type": "Grida",
-      "titolo": "De le vie verso Genova",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che, per comandamento de lo illustre signor Zoanne Iacomo, fin che duri la guerra nessuno mercante o carrettiero porti mercatantie, sale o vettovaglie verso le terre de Genova soggette a lo duca de Milano, né de là le conduca, senza licentia de lo capitaneo. Li homini atti a le arme de le terre verso lo Giogo stiano pronti a la chiamata de li capitanei. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "De le vie verso Genova",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che, per comandamento de lo illustre signor Zoanne Iacomo, fin che duri la guerra nessuno mercante o carrettiero porti mercatantie, sale o vettovaglie verso le terre de Genova soggette a lo duca de Milano, né de là le conduca, senza licentia de lo capitaneo. Li homini atti a le arme de le terre verso lo Giogo stiano pronti a la chiamata de li capitanei. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_sestri",
       "date": "die 9 mensis Octobris MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Per li homini mandati verso Genova",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che, per comandamento de lo illustre signor Zoanne Iacomo, ne le chiese se dicano messe per li homini mandati verso Genova. Le famiglie de coloro che non sono tornati se presentino a lo capitaneo, che ne scriverà li nomi. Li homini atti a le arme se tegnano pronti ad essere arrolati ne le compagnie de lo marchese; nessuno sparga novelle de paura né parli de pace con li nemici senza licentia. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Per li homini mandati verso Genova",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che, per comandamento de lo illustre signor Zoanne Iacomo, ne le chiese se dicano messe per li homini mandati verso Genova. Le famiglie de coloro che non sono tornati se presentino a lo capitaneo, che ne scriverà li nomi. Li homini atti a le arme se tegnano pronti ad essere arrolati ne le compagnie de lo marchese; nessuno sparga novelle de paura né parli de pace con li nemici senza licentia. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
     {
       "id": "bandoChivasso_invasione_sforza",
       "date": "die 29 mensis Octobris MCCCCXXXI",
       "type": "Grida",
-      "titolo": "La compagnia de lo Sforza",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che lo duca de Milano move contra lo Marchesato la compagnia de Francesco Sforza. Per comandamento de lo illustre signor Zoanne Iacomo, li homini de le ville se ritirino dentro le mura con le bestie et le biade; nessuno porti grano, vino o foraggio fora de lo Marchesato; le porte se serrino a l'ora de vespero et se aprano solo per licentia de lo capitaneo. Chi darà ricetto a li nemici serà punito secondo li ordinamenti de la Terra."
+      "title": "La compagnia de lo Sforza",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che lo duca de Milano move contra lo Marchesato la compagnia de Francesco Sforza. Per comandamento de lo illustre signor Zoanne Iacomo, li homini de le ville se ritirino dentro le mura con le bestie et le biade; nessuno porti grano, vino o foraggio fora de lo Marchesato; le porte se serrino a l'ora de vespero et se aprano solo per licentia de lo capitaneo. Chi darà ricetto a li nemici serà punito secondo li ordinamenti de la Terra."
     },
     {
       "id": "bandoChivasso_rifugio_marchese",
       "date": "die 8 mensis Decembris MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Lo marchese è in Chivasso",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo è venuto in Chivasso per attendere qui a la defesa de lo Marchesato. Per comandamento soa, li homini atti a le arme se presentino a lo capitaneo per la guardia de le mura et de le porte; chi tene biade, vino o carne salata ne dica la quantità a li Officiali de la Terra, ché serviranno per lo vitto de la città. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Lo marchese è in Chivasso",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo è venuto in Chivasso per attendere qui a la defesa de lo Marchesato. Per comandamento soa, li homini atti a le arme se presentino a lo capitaneo per la guardia de le mura et de le porte; chi tene biade, vino o carne salata ne dica la quantità a li Officiali de la Terra, ché serviranno per lo vitto de la città. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_casale_occupata",
       "date": "die 10 mensis Decembris MCCCCXXXI",
       "type": "Grida",
-      "titolo": "De Casale et de li fugitivi",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che Casale è venuta in mano de li nemici. Per comandamento de lo illustre signor Zoanne Iacomo, li homini et le femine che fugiscono da Casale et da le terre vicine siano recevuti in Chivasso con carità, et li Officiali de la Terra li allogino ne le case et ne li conventi secondo la possibilità. Lo pane et lo vino non se vendano a prezzo più alto de quello de ogni dì; chi sparge la fame per guadagno serà punito. Le guardie ne le mura et ne le porte siano raddoppiate. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "De Casale et de li fugitivi",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che Casale è venuta in mano de li nemici. Per comandamento de lo illustre signor Zoanne Iacomo, li homini et le femine che fugiscono da Casale et da le terre vicine siano recevuti in Chivasso con carità, et li Officiali de la Terra li allogino ne le case et ne li conventi secondo la possibilità. Lo pane et lo vino non se vendano a prezzo più alto de quello de ogni dì; chi sparge la fame per guadagno serà punito. Le guardie ne le mura et ne le porte siano raddoppiate. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_alleanza_formale",
       "date": "die 20 mensis Decembris MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Per la defesa et per li messaggeri",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che, per le necessità de la guerra et de la defesa de Chivasso, lo illustre signor Zoanne Iacomo ordina che li officiali de la Terra riscuotano una colta straordinaria secondo lo patrimonio de ciascuno; li poveri non siano gravati. Li homini atti a le arme faccano le guardie ne le mura a vicenda, de dì et de nocte. Nessuno exca per la via de Torino senza licentia de lo capitaneo, et nessuno receva lettere o messaggeri de signori forestieri senza mostrarli a lo capitaneo. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Per la defesa et per li messaggeri",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che, per le necessità de la guerra et de la defesa de Chivasso, lo illustre signor Zoanne Iacomo ordina che li officiali de la Terra riscuotano una colta straordinaria secondo lo patrimonio de ciascuno; li poveri non siano gravati. Li homini atti a le arme faccano le guardie ne le mura a vicenda, de dì et de nocte. Nessuno exca per la via de Torino senza licentia de lo capitaneo, et nessuno receva lettere o messaggeri de signori forestieri senza mostrarli a lo capitaneo. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_dichiarazione_guerra",
       "date": "die 22 mensis Decembris MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Lo duca de Savoia et la guerra",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che lo illustre duca de Savoia, nostro cognato, ha scripto a lo illustre signor Zoanne Iacomo parole de guerra, ma insieme ha offerto lo suo aiuto come parente et amico. Per comandamento de lo marchese, fin che se tratta, nessuno mova arme contra li subditi de lo duca de Savoia né faza oltraggio a li soi messaggeri. Li homini atti a le arme se tegnano pronti ma senza movere senza ordine de lo capitaneo, et le guardie ne le porte et ne le mura siano tenute con diligentia. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Lo duca de Savoia et la guerra",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che lo illustre duca de Savoia, nostro cognato, ha scripto a lo illustre signor Zoanne Iacomo parole de guerra, ma insieme ha offerto lo suo aiuto come parente et amico. Per comandamento de lo marchese, fin che se tratta, nessuno mova arme contra li subditi de lo duca de Savoia né faza oltraggio a li soi messaggeri. Li homini atti a le arme se tegnano pronti ma senza movere senza ordine de lo capitaneo, et le guardie ne le porte et ne le mura siano tenute con diligentia. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_protezione_sabauda",
       "date": "die 8 mensis Ianuarii MCCCCXXXII",
       "type": "Grida",
-      "titolo": "La protectione de Savoia",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo, per evitare la ruina de le soe terre, ha accettato l'offerta de lo illustre duca de Savoia, nostro cognato, et pone le terre rimaste sotto la protectione soa. Sopra molte terre se leva la bandiera de Savoia: nessuno la offenda né molesti li officiali de lo duca. Lo marchese se parte per Thonon a conferire con lo duca; durante la soa assentia, lo capitaneo et li officiali de la Terra governeranno secondo li ordinamenti. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "La protectione de Savoia",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo, per evitare la ruina de le soe terre, ha accettato l'offerta de lo illustre duca de Savoia, nostro cognato, et pone le terre rimaste sotto la protectione soa. Sopra molte terre se leva la bandiera de Savoia: nessuno la offenda né molesti li officiali de lo duca. Lo marchese se parte per Thonon a conferire con lo duca; durante la soa assentia, lo capitaneo et li officiali de la Terra governeranno secondo li ordinamenti. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     },
 	{
       "id": "bandoChivasso_thonon",
       "date": "die ultimo mensis Ianuarii MCCCCXXXII",
       "type": "Grida",
-      "titolo": "Grida de li Officiali: lo marchese è a Thonon",
-      "messaggio": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo, con lo illustre Zoanne suo primogenito, è giunto a Thonon presso lo illustre duca de Savoia, suo cognato. Per parte de li Officiali de la Terra et de lo capitaneo, in nome de lo marchese absente, se ordina che le guardie et li ordinamenti stiano como prima, che ne le chiese se dicano messe per la salute de lo marchese et de la soa casa, et che nessuno parli male de li Savoiardi né sparga novelle de paura. Li officiali de lo duca de Savoia, se vengano, siano recevuti con cortesia ma presentati a lo capitaneo. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
+      "title": "Grida de li Officiali: lo marchese è a Thonon",
+      "message": "Se fa sapere a tutti li subditi del Marchesato che lo illustre signor Zoanne Iacomo, con lo illustre Zoanne suo primogenito, è giunto a Thonon presso lo illustre duca de Savoia, suo cognato. Per parte de li Officiali de la Terra et de lo capitaneo, in nome de lo marchese absente, se ordina che le guardie et li ordinamenti stiano como prima, che ne le chiese se dicano messe per la salute de lo marchese et de la soa casa, et che nessuno parli male de li Savoiardi né sparga novelle de paura. Li officiali de lo duca de Savoia, se vengano, siano recevuti con cortesia ma presentati a lo capitaneo. Chi contrafarà serà punito secondo li ordinamenti de la Terra."
     }
   ]
 }

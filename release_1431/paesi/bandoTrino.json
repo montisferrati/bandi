@@ -2,10 +2,10 @@
   "_metaDatiJson": {
     "nomeJson": "bandoTrino",
     "repoJson": "bandi",
-    "note": "Release bandi - rev 3 volgare"
+    "note": "Release bandi"
   },
   "title": "Tavola dei Bandi",
-  "updatedAt": "2026-09-15T12:00:00Z",
+  "updatedAt": "2026-11-25T12:00:00Z",
   "infoLuogo": [
     { 
 	  "fazione": {

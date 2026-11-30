@@ -2,10 +2,10 @@
   "_metaDatiJson": {
     "nomeJson": "bandoMoncalvo",
     "repoJson": "bandi",
-    "note": "Release bandi - rev 3 volgare"
+    "note": "Release bandi"
   },
   "title": "Tavola dei Bandi",
-  "updatedAt": "2026-11-07T12:00:00Z",
+  "updatedAt": "2026-11-25T12:00:00Z",
   "infoLuogo": [
     { 
 	  "fazione": {
@@ -22,8 +22,8 @@
       "id": "bandoMoncalvo_lavigny",
       "date": "die 8 mensis Ianuarii MCCCCXXXII",
       "type": "Grida",
-      "titolo": "Grida de lo capitaneo generale: Savoia in Monferrato",
-      "messaggio": "Se fa sapere a tutti li homini de Moncalvo et de le terre de lo Monferrato che, per comandamento de lo illustre duca de Savoia et per la protectione de lo illustre marchese Zoanne Iacomo, suo cognato, lo nobile Ottonino de Lavigny è insediato in Moncalvo capitaneo generale de lo Monferrato. Sopra le terre che stanno sotto la protectione sabauda se leva la bandiera de Savoia. Nessuno mova arme senza licentia de lo capitaneo; le porte et le mura siano guardate; li officiali de la Terra servano a lo capitaneo, et chi tene biade et fieno ne dica la quantità, per lo vitto de la gente d'arme. Chi contrafarà serà punito secondo li ordini de lo duca."
+      "title": "Grida de lo capitaneo generale: Savoia in Monferrato",
+      "message": "Se fa sapere a tutti li homini de Moncalvo et de le terre de lo Monferrato che, per comandamento de lo illustre duca de Savoia et per la protectione de lo illustre marchese Zoanne Iacomo, suo cognato, lo nobile Ottonino de Lavigny è insediato in Moncalvo capitaneo generale de lo Monferrato. Sopra le terre che stanno sotto la protectione sabauda se leva la bandiera de Savoia. Nessuno mova arme senza licentia de lo capitaneo; le porte et le mura siano guardate; li officiali de la Terra servano a lo capitaneo, et chi tene biade et fieno ne dica la quantità, per lo vitto de la gente d'arme. Chi contrafarà serà punito secondo li ordini de lo duca."
     }
   ]
 }

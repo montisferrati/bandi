@@ -2,10 +2,10 @@
   "_metaDatiJson": {
     "nomeJson": "bandoCasale",
     "repoJson": "bandi",
-    "note": "Release bandi - rev 3 volgare"
+    "note": "Release bandi"
   },
   "title": "Tavola dei Bandi",
-  "updatedAt": "2026-11-06T12:00:00Z",
+  "updatedAt": "2026-11-30T12:00:00Z",
   "infoLuogo": [
     { 
 	  "fazione": {
@@ -22,8 +22,8 @@
       "id": "bando_casale_occupata_1431",
       "date": "die 10 mensis Decembris MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Grida de Francesco Sforza: Casale a lo duca de Milano",
-      "messaggio": "Se fa sapere a li homini de Casale che lo magnifico capitaneo Francesco Sforza, per comandamento de lo illustre duca de Milano Filippo Maria Visconti, ha preso possesso de la terra. Ciascuno attenda a le soe arte et a li soi traffichi in pace: chi sta quieto serà in sicurtà de la persona et de la roba. Le arme se consegnino entro tre dì a li officiali de lo duca; chi darà ricetto a gente d'arme de lo marchese serà punito secondo li ordini de la guerra."
+      "title": "Grida de Francesco Sforza: Casale a lo duca de Milano",
+      "message": "Se fa sapere a li homini de Casale che lo magnifico capitaneo Francesco Sforza, per comandamento de lo illustre duca de Milano Filippo Maria Visconti, ha preso possesso de la terra. Ciascuno attenda a le soe arte et a li soi traffichi in pace: chi sta quieto serà in sicurtà de la persona et de la roba. Le arme se consegnino entro tre dì a li officiali de lo duca; chi darà ricetto a gente d'arme de lo marchese serà punito secondo li ordini de la guerra."
     }
   ]
 }

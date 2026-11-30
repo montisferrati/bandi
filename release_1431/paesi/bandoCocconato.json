@@ -2,16 +2,16 @@
   "_metaDatiJson": {
     "nomeJson": "bandoCocconato",
     "repoJson": "bandi",
-    "note": "Release bandi - rev 3 volgare"
+    "note": "Release bandi"
   },
   "title": "Tavola dei Bandi",
-  "updatedAt": "2026-11-04T12:00:00Z",
+  "updatedAt": "2026-11-30T12:00:00Z",
   "infoLuogo": [
     {
       "fazione": {
         "stato": "Contado di Cocconato",
         "dinastia": "Radicati",
-		"notaFazione": "Consortile di feudatari imperiali (investitura Sigismondo 1413), non vassalli del Monferrato dopo il 1355. Aderenza non vincolante a Gian Galeazzo Visconti (1399); vassallaggio verso il vescovo di Vercelli (investitura 1438). Dedizione ai Savoia solo dal 1446 (post-1430). Stendardo: Radicati o neutro; Visconti sovrastimerebbe il legame."
+		"_notaFazione": "Consortile di feudatari imperiali (investitura Sigismondo 1413), non vassalli del Monferrato dopo il 1355. Aderenza non vincolante a Gian Galeazzo Visconti (1399); vassallaggio verso il vescovo di Vercelli (investitura 1438). Dedizione ai Savoia solo dal 1446 (post-1430). Stendardo: Radicati o neutro; Visconti sovrastimerebbe il legame."
       },
       "type": "Bando",
       "title": "De li mestieri et lavori cercati in Cocconato",
@@ -23,8 +23,8 @@
       "id": "bando_occupazione_cocconato",
       "date": "die 20 mensis Aprilis MCCCCXXXI",
       "type": "Grida",
-      "titolo": "Grida de li signori de Cocconato: lo marchese move arme",
-      "messaggio": "Se fa sapere a li homini de Cocconato et de le terre nostre che lo marchese de Monferrato, Zoanne Iacomo Paleologo, ha mosso arme contra le terre de li signori de Cocconato, de li Turco et de lo vescovo de Asti. Per comandamento de li signori, le porte et le mura siano guardate de dì et de nocte; li homini atti a le arme stiano pronti ad ogni chiamata; nessuno dia ricetto a gente d'arme forestiera senza licentia de lo castellano. Chi contrafarà serà punito secondo li ordinamenti de lo consortile."
+      "title": "Grida de li signori de Cocconato: lo marchese move arme",
+      "message": "Se fa sapere a li homini de Cocconato et de le terre nostre che lo marchese de Monferrato, Zoanne Iacomo Paleologo, ha mosso arme contra le terre de li signori de Cocconato, de li Turco et de lo vescovo de Asti. Per comandamento de li signori, le porte et le mura siano guardate de dì et de nocte; li homini atti a le arme stiano pronti ad ogni chiamata; nessuno dia ricetto a gente d'arme forestiera senza licentia de lo castellano. Chi contrafarà serà punito secondo li ordinamenti de lo consortile."
     }
   ]
 }
